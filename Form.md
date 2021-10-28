@@ -88,7 +88,7 @@ Field: Address
 
 This example displays the fields in three rows, and sets a custom width for the Address field.
 
-![Parties_Form.png](https://github.com/EtheaDev/kitto2/wiki/images/Parties_Form.png)
+![Parties_Form.png](https://github.com/EtheaDev/kitto3/wiki/images/Parties_Form.png)
 
 Another example:
 
@@ -112,4 +112,4 @@ FieldSet:
 
 Here we have two field sets (rendered as bordered boxes containing the field editors) of one row each.
 
-![ActivityInput_Form.png](https://github.com/EtheaDev/kitto2/wiki/images/ActivityInput_Form.png)
+![ActivityInput_Form.png](https://github.com/EtheaDev/kitto3/wiki/images/ActivityInput_Form.png)

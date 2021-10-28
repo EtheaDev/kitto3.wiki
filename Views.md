@@ -58,7 +58,7 @@ Folder: Tables
 The latter example request to the Builder to generate an DataView based on the model OPERATOR\_ROLE with a free search on it. The only required node is Model.
 This is the result:
 
-![TasKitto_OperatorRole.png](https://github.com/EtheaDev/kitto2/wiki/images/TasKitto_OperatorRole.png)
+![TasKitto_OperatorRole.png](https://github.com/EtheaDev/kitto3/wiki/images/TasKitto_OperatorRole.png)
 
 ---
 

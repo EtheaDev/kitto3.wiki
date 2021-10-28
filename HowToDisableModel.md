@@ -4,7 +4,7 @@ The following instructions apply to List Controllers.
 
 Normally the function bar of a List Controller shows the following buttons:
  
-![AllButtons.png](https://github.com/EtheaDev/kitto2/wiki/images/AllButtons.png)
+![AllButtons.png](https://github.com/EtheaDev/kitto3/wiki/images/AllButtons.png)
 
 if you set `IsReadOnly: True` at model level the standard "insert", "Edit" and "Delete" buttons will disappear in all List Controllers using that model.
 
@@ -24,7 +24,7 @@ Controller: List
 
 you will obtain the following situation:
 
-![ViewingEditing.png](https://github.com/EtheaDev/kitto2/wiki/images/ViewingEditing.png)
+![ViewingEditing.png](https://github.com/EtheaDev/kitto3/wiki/images/ViewingEditing.png)
 
 
 ---

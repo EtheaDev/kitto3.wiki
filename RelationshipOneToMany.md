@@ -50,4 +50,4 @@ MainTable:
         Accepted:
 ```
 
-![MasterDetailBottom.PNG](https://github.com/EtheaDev/kitto2/wiki/images/MasterDetailBottom.PNG)
+![MasterDetailBottom.PNG](https://github.com/EtheaDev/kitto3/wiki/images/MasterDetailBottom.PNG)

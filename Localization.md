@@ -90,7 +90,7 @@ LanguagePerSession: True
 ```
 and this is the result:
 
-![LoginMultilanguage.png](https://github.com/EtheaDev/kitto2/wiki/images/LoginMultilanguage.png)
+![LoginMultilanguage.png](https://github.com/EtheaDev/kitto3/wiki/images/LoginMultilanguage.png)
 
 The login page language dependes on the default language choosen for the application (`LanguageId node` in Config.yalm file). In this case the node was setted to en:
 

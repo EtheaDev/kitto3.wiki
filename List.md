@@ -68,7 +68,7 @@ Filters:
         Red: Red
           Expression: HAIR.HAIR_COLOR = 'Red'
 ```
-![Filter_ButtonList.png](https://github.com/EtheaDev/kitto2/wiki/images/Filter_ButtonList.PNG)
+![Filter_ButtonList.png](https://github.com/EtheaDev/kitto3/wiki/images/Filter_ButtonList.PNG)
 
 Example of `DynaList` filter:
 
@@ -95,7 +95,7 @@ Filters:
         Width: 30
 
 ```
-![Filter_Dynalist.png](https://github.com/EtheaDev/kitto2/wiki/images/Filter_Dynalist.PNG)
+![Filter_Dynalist.png](https://github.com/EtheaDev/kitto3/wiki/images/Filter_Dynalist.PNG)
 
 
 Example of `DynaList` filter with a where condition:
@@ -166,6 +166,6 @@ Example of a complex filter with column layout:
         ExpressionTemplate: ACTIVITY_DATE >= (getDate() - {value})
 
 ```
-![Filter_ColumnBreak.png](https://github.com/EtheaDev/kitto2/wiki/images/Filter_ColumnBreak.png)
+![Filter_ColumnBreak.png](https://github.com/EtheaDev/kitto3/wiki/images/Filter_ColumnBreak.png)
 
 See the documentation for [GridPanel](GridPanel), [ChartPanel](ChartPanel) and other data panels for more details 

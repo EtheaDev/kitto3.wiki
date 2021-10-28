@@ -11,6 +11,6 @@ Controller: Viewport
 
 And here's the result:
 
-![https://github.com/EtheaDev/kitto2/wiki/images/Viewport.png](https://github.com/EtheaDev/kitto2/wiki/images/Viewport.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/Viewport.png](https://github.com/EtheaDev/kitto3/wiki/images/Viewport.png)
 
 As you can see the entire space of the web page (identified by the red square) is filled.

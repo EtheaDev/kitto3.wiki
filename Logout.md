@@ -15,4 +15,4 @@ Folder: Session
 
 and this is the result:
 
-![https://CloseSession.png](https://github.com/EtheaDev/kitto2/wiki/images/CloseSession.png)
+![https://CloseSession.png](https://github.com/EtheaDev/kitto3/wiki/images/CloseSession.png)

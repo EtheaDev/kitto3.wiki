@@ -26,6 +26,6 @@ Folder: User
 
 This is the result:
 
-![https://github.com/EtheaDev/kitto2/wiki/images/ToolBar.png](https://github.com/EtheaDev/kitto2/wiki/images/ToolBar.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/ToolBar.png](https://github.com/EtheaDev/kitto3/wiki/images/ToolBar.png)
 
 As you can see into the image, the same structure can be rendered as a ToolBar (red highlighted) or a TreePanel (blue highlighted).

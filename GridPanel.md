@@ -76,7 +76,7 @@ Grouping:
 
 In the template, you use `{text}` to insert the group's default text (which may or may not include the field label, depending on `ShowName`, and does contain the field value) and snippets of Javascript code between `{[` and `]}`. In the Javascript code, `values` holds all the group records (accessible through the `values.rs` recordset).
 
-![Grouping.png](https://github.com/EtheaDev/kitto2/wiki/images/Grouping.PNG)
+![Grouping.png](https://github.com/EtheaDev/kitto3/wiki/images/Grouping.PNG)
 
 Here is a more complex example:
 

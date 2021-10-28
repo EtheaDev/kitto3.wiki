@@ -1,6 +1,6 @@
 # Hello Kitto #
 
-![https://github.com/EtheaDev/kitto2/wiki/images/HelloKitto.png](https://github.com/EtheaDev/kitto2/wiki/images/HelloKitto.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/HelloKitto.png](https://github.com/EtheaDev/kitto3/wiki/images/HelloKitto.png)
 
 HelloKitto is a sample application that you can use to explore the Kitto way of doing things, understand the basic concepts behind the framework, get ideas and copy-paste snippets for your own experimentations.
 

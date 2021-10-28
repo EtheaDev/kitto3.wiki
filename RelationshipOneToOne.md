@@ -37,7 +37,7 @@ Note that:
 The subnode Fields must contain all fields that makes up the key to the other model. These fields only need names, as their data types and other properties are taken from the corresponding fields in the referenced model primary key. 
 
 A reference field is rendered in user interface as a combo box:
-![RelationshipOneToOne.png](https://github.com/EtheaDev/kitto2/wiki/images/RelationshipOneToOne.png)
+![RelationshipOneToOne.png](https://github.com/EtheaDev/kitto3/wiki/images/RelationshipOneToOne.png)
 
 Kitto shows in the combo the `CaptionField` for the referenced model. In this case Kitto is using the default value, the first visible not-key field for the model (Hair_Color).
 
@@ -64,7 +64,7 @@ Fields:
         PhysicalName: EMPLOYEE_ID
 ....
 ``` 
-![ComboIsLarge.png](https://github.com/EtheaDev/kitto2/wiki/images/ComboIsLarge.png)
+![ComboIsLarge.png](https://github.com/EtheaDev/kitto3/wiki/images/ComboIsLarge.png)
 
 If you prefer, you can tell Kitto to open an existing view instead of rendering a combo.
 Just set `IsLookup: True` in the view:
@@ -74,7 +74,7 @@ Just set `IsLookup: True` in the view:
 Type: Data
 IsLookup: True
 ``` 
-![ReferenceIsLarge.png](https://github.com/EtheaDev/kitto2/wiki/images/ReferenceIsLarge.png)
+![ReferenceIsLarge.png](https://github.com/EtheaDev/kitto3/wiki/images/ReferenceIsLarge.png)
 
 
 Here is a more complex case with multiple keys from [KEmployee](KEmployee):

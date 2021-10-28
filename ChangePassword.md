@@ -13,6 +13,6 @@ Folder: Session
 
 and this is the result:
 
-![https://ChangePassword.png](https://github.com/EtheaDev/kitto2/wiki/images/ChangePassword.png)
+![https://ChangePassword.png](https://github.com/EtheaDev/kitto3/wiki/images/ChangePassword.png)
 
-![https://ChangePasswordWindow.png](https://github.com/EtheaDev/kitto2/wiki/images/ChangePasswordWindow.png)
+![https://ChangePasswordWindow.png](https://github.com/EtheaDev/kitto3/wiki/images/ChangePasswordWindow.png)

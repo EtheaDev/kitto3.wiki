@@ -2,7 +2,7 @@
 
 A controller that hosts up to 5 other controllers in a "border" layout.
 
-![https://github.com/EtheaDev/kitto2/wiki/images/BorderPanel.png](https://github.com/EtheaDev/kitto2/wiki/images/BorderPanel.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/BorderPanel.png](https://github.com/EtheaDev/kitto3/wiki/images/BorderPanel.png)
 
 Here's an example:
 
@@ -44,6 +44,6 @@ SubView:
 
 And here's the result:
 
-![https://github.com/EtheaDev/kitto2/wiki/images/BorderPanelExample.png](https://github.com/EtheaDev/kitto2/wiki/images/BorderPanelExample.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/BorderPanelExample.png](https://github.com/EtheaDev/kitto3/wiki/images/BorderPanelExample.png)
 
 As you can see in the `WestView` above, each sub-controller can in turn host other controllers, and so on. You can try to "comment" (just add a leading dot or otherwise alter the name) the `NorthView` and see what happens.

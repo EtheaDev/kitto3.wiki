@@ -37,4 +37,4 @@ Folder: Maintenance
 
 This is the result:
 
-![https://github.com/EtheaDev/kitto2/wiki/images/Treepanel.png](https://github.com/EtheaDev/kitto2/wiki/images/Treepanel.png)
+![https://github.com/EtheaDev/kitto3/wiki/images/Treepanel.png](https://github.com/EtheaDev/kitto3/wiki/images/Treepanel.png)
