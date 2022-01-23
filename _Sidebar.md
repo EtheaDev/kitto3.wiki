@@ -28,7 +28,9 @@
       * [Access Control](Config_AccessControl)
       * [Logging](Config_Logging)
       * [Support Files](SupportFiles)
-  * [KIDE: the Kitto IDE](KittoEntKIDE)
+  * [Kitto Enterprise](KittoEnt)
+    * [KIDE: the Kitto IDE](KittoEntKIDE)
+    * [Enterprise components](KittoEntComponents)
   * Examples
     * [HelloKitto](HelloKitto)
     * [TasKitto](TasKitto)
