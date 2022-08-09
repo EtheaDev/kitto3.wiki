@@ -1,4 +1,4 @@
-[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)# TasKitto #
+[Click here to launch Live Demo of TasKitto](http://www.ethea.it/kitto_demo.html)# TasKitto #
 
 ![TasKitto.png](https://github.com/EtheaDev/kitto3/wiki/images/TasKitto.png)
 
