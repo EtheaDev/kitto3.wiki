@@ -7,7 +7,9 @@ TasKitto is a sample application that manages a database of a few tables modelin
 Copying and renaming the application directory and the project within is the fastest way to create a new application.
 
 # Live Demo #
-[Click here to launch Live Demo of Hello Kitto](http://www.ethea.it/kitto_demo.html)
+[Click here to launch Live Demo of Hello Kitto](https://scm.ethea.it/taskitto3/app)
+
+Use UserName: "guest" and Password "password" to enter demo!
 
 # Features #
 
