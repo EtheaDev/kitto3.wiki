@@ -7,7 +7,7 @@ HelloKitto is a sample application that you can use to explore the Kitto way of 
 Also, copying and renaming the application directory and the project within is the fastest way to create a new application.
 
 # Live Demo #
-[Click here to launch Live Demo of Hello Kitto](http://kitto.ethea.it/kitto/hellokitto)
+[Click here to launch Live Demo of Hello Kitto](https://scm.ethea.it/hellokitto3/app)
 # Features #
 
 The features of KItto used by HelloKitto are:
