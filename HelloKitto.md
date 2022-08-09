@@ -8,6 +8,9 @@ Also, copying and renaming the application directory and the project within is t
 
 # Live Demo #
 [Click here to launch Live Demo of Hello Kitto](https://scm.ethea.it/hellokitto3/app)
+
+Use UserName: "guest" and Password "password" to enter demo!
+
 # Features #
 
 The features of KItto used by HelloKitto are:
