@@ -35,7 +35,7 @@ Kitto offers the following features for application development:
 
 Kitto integrates with other tools to implement some of its features:
 
-  * [ExtJS 7.0](https://docs.sencha.com/extjs/7.0.0/index.html) for the client-side user interface.
+  * [ExtJS 7](https://docs.sencha.com/extjs/index.html) for the client-side user interface.
   * [WebBroker](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Creating_Web_Server_Applications_with_Web_Broker) as a web server.
   * [dxgettext](http://dxgettext.po.dk/) for localization.
 
